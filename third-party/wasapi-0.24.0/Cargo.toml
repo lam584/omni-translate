@@ -54,7 +54,7 @@ version = "0.1"
 version = "2.0"
 
 [dependencies.windows]
-version = "0.62"
+version = "0.101"
 features = [
     "Foundation",
     "Win32_Media_Audio",
@@ -73,5 +73,5 @@ features = [
 ]
 
 [dependencies.windows-core]
-version = "0.62"
+version = "0.101"
 

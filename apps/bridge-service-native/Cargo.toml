@@ -23,7 +23,7 @@ sha2 = "0.10"
 uuid = { version = "1", features = ["v4"] }
 wasapi = "0.24.0"
 # Match wasapi's native COM types without touching workspace-wide dependencies.
-windows = { version = "=0.62.2", features = [
+windows = { version = "=0.101.0", features = [
   "Win32_Foundation",
   "Win32_Media_Audio",
   "Win32_Media_KernelStreaming",
@@ -35,7 +35,7 @@ windows = { version = "=0.62.2", features = [
   "Win32_UI_Shell_PropertiesSystem",
   "Win32_System_Threading",
 ] }
-windows-sys = { version = "0.61.2", features = [
+windows-sys = { version = "0.101.0", features = [
   "Win32_Foundation",
   "Win32_Security",
   "Win32_Security_Authorization",
